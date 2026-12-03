@@ -1,0 +1,26 @@
+# One Worker serves both the Next.js pages and the Hono API on /api/*.
+# Domain: प्रज्ञामित्र.com  -> punycode: xn--81besvwje3ik8kcf.com
+name = "pragya-mitra"
+main = ".open-next/worker.js"
+compatibility_date = "2025-03-01"
+compatibility_flags = ["nodejs_compat"]
+
+assets = { directory = ".open-next/assets", binding = "ASSETS" }
+
+[observability]
+enabled = true
+
+# Wildcard subdomain per school: <slug>.प्रज्ञामित्र.com
+routes = [
+  { pattern = "*.xn--81besvwje3ik8kcf.com/*", zone_name = "xn--81besvwje3ik8kcf.com" }
+]
+
+[vars]
+APP_BASE_DOMAIN = "xn--81besvwje3ik8kcf.com"
+NODE_ENV = "production"
+
+# Secrets (set with `wrangler secret put <NAME>`):
+#   DATABASE_URL           Neon POOLED connection string (host contains "-pooler")
+#   SESSION_SECRET         long random string used to sign session cookies
+#   WHATSAPP_TOKEN         Meta Cloud API access token
+#   WHATSAPP_PHONE_ID      Meta Cloud API sender phone number id

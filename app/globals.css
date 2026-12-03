@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+:root {
+  --pm-brand: #4338ca;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Devanagari',
+    'Nirmala UI', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

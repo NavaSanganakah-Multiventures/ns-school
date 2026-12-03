@@ -1,0 +1,9 @@
+# Neon POOLED connection string (host must contain "-pooler")
+DATABASE_URL=postgresql://app_user:PASSWORD@ep-xxxx-pooler.ap-southeast-1.aws.neon.tech/pragyamitra?sslmode=require
+# Random 32+ chars, signs the session cookie
+SESSION_SECRET=change-me-to-a-long-random-string
+# WhatsApp Cloud API
+WHATSAPP_TOKEN=
+WHATSAPP_PHONE_ID=
+# Local dev only: tenant slug used when there is no subdomain (localhost)
+DEV_TENANT_SLUG=demo
